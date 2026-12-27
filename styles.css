@@ -757,15 +757,16 @@ details p {
   border-radius: 18px;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
-  background: #111827;
+  background: var(--hero);
 }
 
 .launch-video video {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  background: #111827;
+  object-fit: cover;
+  object-position: center;
+  background: var(--hero);
 }
 
 .launch-video video:focus-visible {
