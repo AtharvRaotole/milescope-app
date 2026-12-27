@@ -116,7 +116,11 @@ a {
 .nav a:hover,
 .footer-links a:hover,
 .nav a:focus-visible,
-.footer-links a:focus-visible {
+.footer-links a:focus-visible,
+.guide-card a:hover,
+.guide-card a:focus-visible,
+.related-guides a:hover,
+.related-guides a:focus-visible {
   color: var(--text);
 }
 
@@ -147,7 +151,12 @@ a {
 .footer-links a:focus-visible,
 .brand:focus-visible,
 summary:focus-visible,
-input:focus-visible {
+input:focus-visible,
+.prose a:focus-visible,
+.guide-card a:focus-visible,
+.related-guides a:focus-visible,
+.crumb a:focus-visible,
+.faq-list a:focus-visible {
   outline: 2px solid #047857;
   outline-offset: 3px;
 }
@@ -213,6 +222,7 @@ h3 {
 .card p,
 .price-note,
 .faq-list p,
+.faq-list a,
 .cta p,
 .disclaimer,
 .footer-sub,
@@ -533,6 +543,208 @@ details p {
   font-size: 0.92rem;
 }
 
+.guide-hero {
+  background: var(--hero);
+  padding: 40px 0 48px;
+}
+
+.guide-hero h1 {
+  max-width: 22ch;
+}
+
+.crumb {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.crumb a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.crumb a:hover {
+  color: var(--text);
+}
+
+.prose {
+  max-width: 46rem;
+}
+
+.prose p,
+.prose li,
+.note-card p,
+.example-card p,
+.guide-card p,
+.callout p {
+  color: var(--muted);
+}
+
+.prose p,
+.prose ul,
+.prose ol {
+  margin: 14px 0 0;
+}
+
+.prose h2 {
+  margin-top: 0;
+  max-width: none;
+}
+
+.prose h3 {
+  margin-top: 28px;
+}
+
+.prose a,
+.callout a,
+.note-card a,
+.faq-list a {
+  color: #047857;
+  font-weight: 600;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.2rem;
+}
+
+.prose li + li {
+  margin-top: 8px;
+}
+
+.rate-grid,
+.example-grid,
+.guides-grid,
+.split-grid,
+.feature-grid {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.rate-card,
+.example-card,
+.guide-card,
+.note-card,
+.callout {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.04);
+  padding: 22px;
+}
+
+.rate-card .rate-value,
+.example-card .example-total {
+  margin: 10px 0 0;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.rate-card .rate-period,
+.example-card .example-label,
+.guide-card .guide-kicker {
+  margin: 0;
+  color: #047857;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.rate-card p,
+.example-card p,
+.guide-card p {
+  margin: 12px 0 0;
+}
+
+.guide-card h3 {
+  margin-top: 10px;
+}
+
+.guide-card a {
+  display: inline-block;
+  margin-top: 14px;
+  color: #047857;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.table-wrap {
+  margin-top: 22px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--white);
+}
+
+.rate-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+}
+
+.rate-table th,
+.rate-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.rate-table th {
+  font-size: 0.86rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--hero);
+}
+
+.rate-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.callout {
+  margin-top: 28px;
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+.callout p {
+  margin: 10px 0 0;
+}
+
+.related-guides {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 18px;
+}
+
+.related-guides a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.split-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.split-list li + li {
+  margin-top: 8px;
+}
+
+.hero-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 @media (min-width: 860px) {
   .nav {
     display: flex;
@@ -567,6 +779,21 @@ details p {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .guide-hero {
+    padding: 56px 0 64px;
+  }
+
+  .rate-grid,
+  .example-grid,
+  .split-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature-grid,
+  .guides-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
   .device {
     width: 280px;
   }
@@ -578,7 +805,8 @@ details p {
 }
 
 @media (max-width: 859px) {
-  h1 {
+  h1,
+  .guide-hero h1 {
     max-width: none;
   }
 
