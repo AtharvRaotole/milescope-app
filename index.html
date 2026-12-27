@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MileScope - Free Automatic Mileage Tracker for iPhone</title>
+  <meta name="description" content="Free automatic mileage tracker for iPhone. Automatic logging and PDF/CSV exports stay free. No account required, no ads, trips stay on your iPhone.">
+  <meta name="theme-color" content="#F8F8F5">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://atharvraotole.github.io/milescope-app/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-512.png">
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/screen-1.jpg">
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MileScope">
+  <meta property="og:title" content="MileScope">
+  <meta property="og:description" content="Free automatic mileage tracker for iPhone. Automatic logging and PDF/CSV exports stay free. No account required.">
+  <meta property="og:url" content="https://atharvraotole.github.io/milescope-app/">
+  <meta property="og:image" content="https://atharvraotole.github.io/milescope-app/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MileScope, auto mileage log for taxes">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MileScope">
+  <meta name="twitter:description" content="Free automatic mileage tracker for iPhone. Automatic logging and PDF/CSV exports stay free. No account required.">
+  <meta name="twitter:image" content="https://atharvraotole.github.io/milescope-app/og.jpg">
+  <meta name="twitter:image:alt" content="MileScope, auto mileage log for taxes">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MileScope",
+        "alternateName": "Auto mileage log for taxes",
+        "operatingSystem": "iOS 16.4+",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Mileage tracker",
+        "description": "Free automatic mileage tracker for iPhone. Built for US delivery drivers, rideshare drivers, gig drivers, and self-employed people. No account required, no ads, trips stay on the iPhone. Automatic logging, Shift Mode, and PDF/CSV exports are free. Optional Premium is available.",
+        "url": "https://atharvraotole.github.io/milescope-app/",
+        "downloadUrl": "https://apps.apple.com/us/app/milescope/id6841264272",
+        "installUrl": "https://apps.apple.com/us/app/milescope/id6841264272",
+        "image": "https://atharvraotole.github.io/milescope-app/icon-512.png",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free to download. Automatic logging, Shift Mode, and PDF/CSV exports are free."
+          },
+          {
+            "@type": "Offer",
+            "name": "MileScope Premium monthly",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "description": "Optional Premium. 14-day free trial for new subscribers."
+          },
+          {
+            "@type": "Offer",
+            "name": "MileScope Premium yearly",
+            "price": "29.99",
+            "priceCurrency": "USD",
+            "description": "Optional Premium. 14-day free trial for new subscribers."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is MileScope really free for automatic mileage tracking and PDF/CSV exports?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. MileScope is free to download. Automatic logging, Shift Mode, and PDF and CSV exports are free. MileScope Premium is optional."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the 2026 IRS standard mileage rate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For business miles, the IRS standard mileage rate is 72.5 cents per mile from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026. The current rate is 76 cents per mile. Estimates only, not tax advice. Not affiliated with the IRS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to create an account or share my trips on external servers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No account is required, and there are no ads. Trips stay on your iPhone. You can optionally back up to your own private iCloud. Face ID App Lock is available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Shift Mode work for delivery and rideshare drivers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start a shift and every mile counts as business until you end it. That is useful when a whole delivery or rideshare shift is business driving."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does MileScope compare to subscription mileage trackers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MileScope keeps automatic logging, Shift Mode, and PDF and CSV exports free, so those core tools do not require a subscription. No account is required, there are no ads, and trips stay on your iPhone. Premium is optional and adds year-end summaries, estimated tax dates, dollars per mile for shifts, and saving imported past drives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I export a free PDF and CSV mileage log for taxes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Export a tax-ready mileage report as a PDF or CSV with date, purpose, start, end, and miles. Mixed-rate years are handled period by period. PDF and CSV exports are free."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img src="icon-512.png" width="32" height="32" alt="">
+        <span>MileScope</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#calculator">Calculator</a>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screenshots</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small" href="https://apps.apple.com/us/app/milescope/id6841264272">Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">iPhone mileage log app for iOS 16.4 or later</p>
+          <h1>Free automatic mileage tracker for iPhone</h1>
+          <p class="lead">Built for delivery drivers, rideshare drivers, and self-employed folks. No account required, no ads, and your trips stay on your iPhone.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://apps.apple.com/us/app/milescope/id6841264272">Download free on the App Store</a>
+          </div>
+          <ul class="trust-notes">
+            <li>Free automatic logging</li>
+            <li>Free PDF &amp; CSV exports</li>
+            <li>76¢/mi current IRS rate</li>
+          </ul>
+        </div>
+        <figure class="hero-shot">
+          <div class="device">
+            <img src="images/screen-1.jpg" width="398" height="932" alt="MileScope Overview screen from the App Store listing, showing the 2026 deduction estimate, Shift Mode, and weekly business miles.">
+          </div>
+          <figcaption>Overview screen from the live App Store listing</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="wrap calculator-layout">
+        <div>
+          <p class="eyebrow">2026 IRS standard mileage rate</p>
+          <h2>Mileage deduction calculator</h2>
+          <p class="section-lead">Pick how many business miles you drive in a typical week. This mileage deduction calculator estimates a yearly total at the current IRS business rate of 76 cents per mile.</p>
+        </div>
+        <form class="calculator-card" id="deduction-form">
+          <label for="weekly-miles">Business miles per week</label>
+          <div class="slider-row">
+            <input id="weekly-miles" name="weekly-miles" type="range" min="50" max="1000" step="10" value="200">
+            <output id="weekly-miles-value" for="weekly-miles">200 mi</output>
+          </div>
+          <p class="range-hint">50 to 1,000 miles per week</p>
+          <dl class="calc-results">
+            <div>
+              <dt>Estimated business miles per year</dt>
+              <dd id="yearly-miles">10,400 mi</dd>
+            </div>
+            <div>
+              <dt>Estimated yearly deduction</dt>
+              <dd id="yearly-deduction">$7,904</dd>
+            </div>
+          </dl>
+          <p class="fine-print">This estimate uses the current rate of 76¢ per mile, in effect since July 1, 2026. From January 1 to June 30, 2026, the business rate was 72.5¢ per mile. Yearly miles are weekly miles times 52. Estimate only, not tax advice.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-white" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>A business mileage log that stays out of the way</h2>
+        <p class="section-lead">Built for delivery drivers, rideshare drivers, and self-employed people who need a clear business mileage log on iPhone.</p>
+        <div class="card-grid">
+          <article class="card">
+            <p class="step">1</p>
+            <h3>Automatic trip logging in the background</h3>
+            <p>MileScope detects drives even when your phone is locked. Motion sensing keeps GPS off when you are not driving, which helps save battery. You can also start a trip with one tap.</p>
+          </article>
+          <article class="card">
+            <p class="step">2</p>
+            <h3>Sort business vs personal in one tap</h3>
+            <p>Mark a trip as business, personal, medical, or charity. Gap alerts flag miles that might be missing. For a whole work shift, start Shift Mode and every mile counts as business until you end it.</p>
+          </article>
+          <article class="card">
+            <p class="step">3</p>
+            <h3>Export PDF and CSV reports for free</h3>
+            <p>Download a clean PDF or CSV anytime. Each export includes date, purpose, start, end, and miles for your tax preparer. Mixed-rate years are handled period by period.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screens">
+      <div class="wrap">
+        <p class="eyebrow">From the App Store</p>
+        <h2>Real screens from the live listing</h2>
+        <p class="section-lead">These are the actual MileScope App Store screenshots, not mockups.</p>
+        <div class="shots-grid">
+          <figure>
+            <img src="images/store-1.jpg" width="598" height="1300" loading="lazy" alt="App Store screenshot: Drive. Your miles log themselves. MileScope Overview with automatic logging and Shift Mode.">
+            <figcaption>Automatic logging and Shift Mode</figcaption>
+          </figure>
+          <figure>
+            <img src="images/store-2.jpg" width="598" height="1300" loading="lazy" alt="App Store screenshot: Sort every trip in one tap. Trips list with business, personal, medical, and charity filters.">
+            <figcaption>Sort every trip in one tap</figcaption>
+          </figure>
+          <figure>
+            <img src="images/store-3.jpg" width="598" height="1300" loading="lazy" alt="App Store screenshot: See every route and what it is worth. Trip detail with map, miles, and estimated deduction.">
+            <figcaption>See each route and its estimate</figcaption>
+          </figure>
+          <figure>
+            <img src="images/store-4.jpg" width="598" height="1300" loading="lazy" alt="App Store screenshot: Shift Mode for gig work. On shift card with business miles counted until the shift ends.">
+            <figcaption>Shift Mode for a whole work shift</figcaption>
+          </figure>
+          <figure>
+            <img src="images/store-5.jpg" width="598" height="1300" loading="lazy" alt="App Store screenshot: Ready for tax time. Reports screen with Export PDF and Export CSV.">
+            <figcaption>Free PDF and CSV mileage log export</figcaption>
+          </figure>
+          <figure>
+            <img src="images/store-6.jpg" width="598" height="1300" loading="lazy" alt="App Store screenshot: Logging is free. Premium is optional. Premium screen with yearly and monthly prices.">
+            <figcaption>Logging is free. Premium is optional.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="pricing">
+      <div class="wrap">
+        <p class="eyebrow">Pricing</p>
+        <h2>Free mileage tracker without a required subscription</h2>
+        <p class="section-lead">Automatic logging, Shift Mode, and PDF/CSV exports are included at no cost. Premium is optional.</p>
+        <div class="pricing-grid">
+          <article class="price-card price-card-free">
+            <h3>Free</h3>
+            <p class="price">$0</p>
+            <p class="price-note">Free to download</p>
+            <ul>
+              <li>Automatic background logging</li>
+              <li>One-tap Start trip</li>
+              <li>Trip sorting and gap alerts</li>
+              <li>Shift Mode</li>
+              <li>PDF and CSV exports</li>
+              <li>Multiple vehicles, each with its own odometer readings</li>
+              <li>No account required and no ads</li>
+              <li>Trips stay on your iPhone, with optional backup to your private iCloud</li>
+              <li>Face ID App Lock</li>
+            </ul>
+            <a class="btn" href="https://apps.apple.com/us/app/milescope/id6841264272">Download free on the App Store</a>
+          </article>
+          <article class="price-card">
+            <h3>MileScope Premium</h3>
+            <p class="price">$4.99<span>/month</span></p>
+            <p class="price-note">or $29.99/year. 14-day free trial for new subscribers.</p>
+            <ul>
+              <li>Year-end mileage summary</li>
+              <li>Estimated tax dates and set-aside</li>
+              <li>Dollars per mile for shifts</li>
+              <li>Saving imported past drives</li>
+            </ul>
+            <a class="btn btn-secondary" href="https://apps.apple.com/us/app/milescope/id6841264272">View on the App Store</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap wrap-narrow">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions from drivers</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Is MileScope really free for automatic mileage tracking and PDF/CSV exports?</summary>
+            <p>Yes. MileScope is free to download. Automatic logging, Shift Mode, and PDF and CSV exports are free. MileScope Premium is optional.</p>
+          </details>
+          <details>
+            <summary>What is the 2026 IRS standard mileage rate?</summary>
+            <p>For business miles, the IRS standard mileage rate is 72.5 cents per mile from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026. The current rate is 76 cents per mile. Estimates only, not tax advice. Not affiliated with the IRS.</p>
+          </details>
+          <details>
+            <summary>Do I need to create an account or share my trips on external servers?</summary>
+            <p>No account is required, and there are no ads. Trips stay on your iPhone. You can optionally back up to your own private iCloud. Face ID App Lock is available.</p>
+          </details>
+          <details>
+            <summary>How does Shift Mode work for delivery and rideshare drivers?</summary>
+            <p>Start a shift and every mile counts as business until you end it. That is useful when a whole delivery or rideshare shift is business driving.</p>
+          </details>
+          <details>
+            <summary>How does MileScope compare to subscription mileage trackers?</summary>
+            <p>MileScope keeps automatic logging, Shift Mode, and PDF and CSV exports free, so those core tools do not require a subscription. No account is required, there are no ads, and trips stay on your iPhone. Premium is optional and adds year-end summaries, estimated tax dates, dollars per mile for shifts, and saving imported past drives.</p>
+          </details>
+          <details>
+            <summary>How do I export a free PDF and CSV mileage log for taxes?</summary>
+            <p>Export a tax-ready mileage report as a PDF or CSV with date, purpose, start, end, and miles. Mixed-rate years are handled period by period. PDF and CSV exports are free.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <img src="icon-512.png" width="64" height="64" alt="MileScope app icon">
+        <h2>Start your mileage log on iPhone</h2>
+        <p>Download MileScope from the US App Store. Free automatic logging, with optional Premium.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/milescope/id6841264272">Download free on the App Store</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <img src="icon-512.png" width="28" height="28" alt="">
+          <span>MileScope</span>
+        </a>
+        <p class="footer-sub">Auto mileage log for taxes</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and support">
+        <a href="https://atharvraotole.github.io/milescope-legal/privacy.html">Privacy Policy</a>
+        <a href="https://atharvraotole.github.io/milescope-legal/terms.html">Terms of Use</a>
+        <a href="https://atharvraotole.github.io/milescope-legal/support.html">Support</a>
+        <a href="mailto:milescope.app@gmail.com">milescope.app@gmail.com</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <p class="disclaimer">Estimates only, not tax advice. Not affiliated with the IRS.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
