@@ -797,11 +797,6 @@ details p {
   .device {
     width: 280px;
   }
-
-  .footer-grid {
-    grid-template-columns: 1fr auto;
-    align-items: start;
-  }
 }
 
 @media (max-width: 859px) {
